@@ -1,44 +1,24 @@
-# 🚍 ZTM Warsaw Integration for Home Assistant
+# 🚍 Warsaw Public Transport (ztm_warsaw)
 
-Welcome to the official **ZTM Warsaw Integration** wiki.
+A Home Assistant integration that shows the next **scheduled** departures of one Warsaw public-transport line at one stop pole as a sensor. The data come from the City of Warsaw's open data portal. It is a timetable, not a live view: there are no vehicle positions, delays or disruptions.
 
-This integration brings real-time and timetable-based departure data from the City of Warsaw public transport API directly into Home Assistant. Track buses, trams, metro lines, night lines, and more — all from your dashboard or automations.
+This wiki is the user manual. The project's front page, with the features and screenshots, is the [README](https://github.com/solarssk/ztm_warsaw#readme).
 
-> Powered by data from [api.um.warszawa.pl](https://api.um.warszawa.pl) — the official Warsaw public transport data provider.
+## Pages
 
----
+| Page | What is in it |
+|---|---|
+| [Installation](0.-Installation) | HACS or manual installation |
+| [Configuration](1.-Configuration) | Getting a key or token, adding a sensor, the options |
+| [Concepts](2.-Concepts) | Stop ID and pole, the service day, night lines, what the sensor shows |
+| [Troubleshooting](3.-Troubleshooting) | States, messages, re-authentication, diagnostics, known behaviour |
+| [Roadmap](4.-Roadmap) | Where plans and changes are written down |
+| [Contributing](5.-Contributing) | Bug reports, pull requests, security reports |
 
-## 📚 Wiki Pages
+## Quick start
 
-| Page | Description |
-|------|-------------|
-| [Installation](0.-Installation) | How to install via HACS or manually |
-| [Configuration](1.-Configuration) | How to set up stops, lines, and options |
-| [Concepts](2.-Concepts) | Stop ID vs. Stop Number, night lines, service days explained |
-| [Troubleshooting](3.-Troubleshooting) | Common issues and how to fix them |
-| [Roadmap](4.-Roadmap) | What's planned for future versions |
-| [Contributing](5.-Contributing) | How to contribute to the project |
+1. Install **Warsaw Public Transport** with HACS and restart Home Assistant.
+2. Get a token at [dane.um.warszawa.pl/pl/key-api](https://dane.um.warszawa.pl/pl/key-api) (an old API key also works for now).
+3. **Settings → Devices & Services → Add Integration → Warsaw Public Transport**, then enter the key or token, the stop ID, the pole number and the line.
 
----
-
-## 🔧 Quick Start
-
-1. Install via **HACS** (search for *Warsaw Public Transport*)
-2. Restart Home Assistant
-3. Go to **Settings → Devices & Services → Add Integration**
-4. Search for **Warsaw Public Transport**
-5. Enter your API key, stop ID, stop number, and line
-
-That's it — your sensor is live.
-
----
-
-## 📋 Requirements
-
-- Home Assistant **2024.4** or newer
-- API key from [api.um.warszawa.pl](https://api.um.warszawa.pl) (free registration)
-
----
-
-**Questions or issues?** → [Open an issue on GitHub](https://github.com/solarssk/ztm_warsaw/issues)  
-**Latest release** → [Releases](https://github.com/solarssk/ztm_warsaw/releases)
+The wiki is published from the repository (`docs/wiki/`); edit the files there, not in the wiki's web interface.
